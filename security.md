@@ -188,7 +188,7 @@ Use the button in the Quick Start section.
 
 ---
 
-*Counter-Strike 2 · Updated 2026-12-16 · Shared under the MIT License*
+*Counter-Strike 2 · Updated 2026-12-17 · Shared under the MIT License*
 
 
-Updated 2026-12-16.
+Updated 2026-12-17.
